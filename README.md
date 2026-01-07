@@ -19,7 +19,14 @@ Spotify has Wrapped, now you have LinkedIn Wrapped. A fun analysis of your year 
 2. Extract the zip file
 3. Update the `BASE` path in the notebook to point to your extracted data
 4. Run all cells and enjoy your year in review!
+5. For turning this into a graphic, there are a few templates available to modify online:
+     https://2025spotifywrapped.usebutter.com/
+     https://slidechef.net/templates/spotify-wrapped-2025-template/
+     https://www.figma.com/community/file/1580122793950964435/spotify-wrapped-2025-templates
 
+     I used the figma one to create mine :)
+
+   
 ## Requirements
 
 ```
